@@ -1,0 +1,22 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint app/"
+  },
+  "dependencies": {
+    "next": "canary",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@next/eslint-plugin-next": "canary",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "eslint": "^9.37.0",
+    "eslint-config-next": "canary",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "create-next-app": "canary"
+  }
+}
